@@ -1,0 +1,83 @@
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<style>
+#bb{
+   background-color:#2A2A2A;
+}
+
+#sl{
+   background-color:#F7F7F7;
+}
+
+#b{
+   background-color:#D8E1ED;
+}
+
+#r{
+   background-color:#421515;
+}
+
+.bts{
+   width:50;
+   height:50;
+   border: 3px solid #888888;
+   border-radius: 25px;
+}
+</style>
+
+<script>
+function showColor(cid){
+
+if(cid==1){
+document.getElementById("i18photo").setAttribute("src","i18b.jpg");
+]
+elseif(cid==2){
+ document.getElementById("i18photo").setAttribute("src","i18s.jpg");
+}
+elseif(cid==3){
+ document.getElementById("i18photo").setAttribute("src","i18i.jpg");
+}
+else{
+
+ document.getElementById("i18photo").setAttribute("src","i18r.jpg");
+}
+
+
+
+
+      
+     
+     
+      document.getElementById("i18photo").setAttribute("src","i18r.jpg");
+}
+
+</script>
+
+</head>
+
+<body bgcolor="#000000">
+
+<center>
+
+<font size="5" color="#ffffff">21002，選你喜歡的顏色</font>
+
+<br>
+
+<img id="i18photo" src="i18pro.jpg" height="400">
+
+<br><br>
+
+<input type="button" id="bb" class="bts" onclick="javascript:{showColor(1);}"></input>
+<input type="button" id="sl" class="bts" onclick="javascript:{showColor(2);}"></input>
+<input type="button" id="b" class="bts" onclick="javascript:{showColor(3);}"></input>
+<input type="button" id="r" class="bts" onclick="javascript:{showColor(4);}"></input>
+
+</center>
+
+</body>
+
+</html>
